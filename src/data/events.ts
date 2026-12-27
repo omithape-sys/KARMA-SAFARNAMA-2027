@@ -71,7 +71,7 @@ export const festivalEvents: FestivalEvent[] = [
     name: 'DO RAASTE, EK MANZIL',
     category: 'DEBATE',
     time: '9:30 – 11:00 AM',
-    venue: 'CR 6',
+    venue: 'CR-7',
     description: 'Two perspectives, powerful arguments and one platform.',
     icon: MessagesSquare,
     rules: [
@@ -114,7 +114,7 @@ export const festivalEvents: FestivalEvent[] = [
     name: 'MUSHAYIRI MIC',
     category: 'OPEN MIC',
     time: '11:00 AM – 12:30 PM',
-    venue: 'CR 1',
+    venue: 'Seminar Hall',
     description:
       'A stage for poetry, expression and stories waiting to be heard.',
     icon: Mic2,

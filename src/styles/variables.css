@@ -1,0 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Brand colours */
+  --color-maroon: #541B2B;
+  --color-burgundy: #35111D;
+  --color-gold: #C49A52;
+  --color-gold-light: #DFC18A;
+  --color-cream: #F6F0E4;
+  --color-ivory: #FFFAF1;
+  --color-brown: #766B62;
+
+  /* Text */
+  --color-text: #29201D;
+  --color-muted: #81756C;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Layout */
+  --container-width: 1240px;
+  --nav-height: 82px;
+
+  /* Effects */
+  --shadow-soft: 0 12px 40px rgba(53, 17, 29, 0.10);
+  --shadow-strong: 0 20px 60px rgba(53, 17, 29, 0.18);
+
+  --transition: 300ms ease;
+}

@@ -1,0 +1,460 @@
+.register-page {
+  min-height: 100vh;
+  background: var(--color-cream);
+}
+
+/* ==============================
+   REGISTER HERO
+============================== */
+.register-hero {
+  position: relative;
+  padding: 85px 24px 95px;
+  background: radial-gradient(
+    ellipse at center,
+    #692a3b 0%,
+    #451725 55%,
+    #35111d 100%
+  );
+  color: var(--color-cream);
+  text-align: center;
+  overflow: hidden;
+}
+
+.register-hero::before {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgba(196, 154, 82, 0.35);
+  pointer-events: none;
+}
+
+.register-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 880px;
+  margin: auto;
+}
+
+.register-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--color-gold-light);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.register-label span {
+  color: var(--color-gold);
+}
+
+.register-hero h1 {
+  margin-top: 20px;
+  font-family: var(--font-heading);
+  font-size: clamp(44px, 7vw, 82px);
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--color-cream);
+}
+
+.register-hero h1 span {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.register-subtitle {
+  max-width: 650px;
+  margin: 20px auto 0;
+  color: rgba(246, 240, 228, 0.85);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.register-subtitle strong {
+  color: var(--color-gold-light);
+}
+
+.register-hero-meta {
+  margin-top: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 12px 24px;
+  border-top: 1px solid rgba(196, 154, 82, 0.5);
+  border-bottom: 1px solid rgba(196, 154, 82, 0.5);
+  color: rgba(246, 240, 228, 0.88);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.register-hero-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* ==============================
+   SHARED CONTAINER
+============================== */
+.register-container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+.register-section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.register-eyebrow {
+  display: inline-block;
+  color: #a27a3e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+}
+
+.register-section-header h2 {
+  margin-top: 12px;
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 500;
+  color: var(--color-burgundy);
+}
+
+.register-section-header h2 span {
+  color: #a77b3f;
+  font-style: italic;
+}
+
+/* ==============================
+   DUAL DAY PORTAL CARDS
+============================== */
+.register-main-section {
+  padding: 80px 24px;
+  background: var(--color-ivory);
+}
+
+.dual-portal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.day-portal-card {
+  background: #ffffff;
+  border: 1px solid var(--color-gold);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.day-portal-card:hover {
+  transform: translateY(-4px);
+}
+
+.day-portal-header {
+  padding: 32px 30px 26px;
+  background: linear-gradient(
+    135deg,
+    var(--color-maroon) 0%,
+    var(--color-burgundy) 100%
+  );
+  border-bottom: 2px solid var(--color-gold);
+  color: var(--color-ivory);
+}
+
+.portal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--color-gold-light);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.day-portal-header h2 {
+  margin-top: 10px;
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 500;
+  line-height: 1.08;
+  color: var(--color-ivory);
+}
+
+.day-portal-header h2 span {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.day-portal-header p {
+  margin-top: 8px;
+  font-size: 13px;
+  color: rgba(246, 240, 228, 0.8);
+}
+
+.day-portal-list {
+  padding: 28px 30px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.day-portal-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.day-portal-list svg {
+  color: #a27a3e;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.day-portal-footer {
+  padding: 0 30px 30px;
+}
+
+.portal-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 22px;
+  background: var(--color-gold);
+  color: var(--color-burgundy);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  transition: var(--transition);
+}
+
+.portal-primary-btn:hover {
+  background: var(--color-burgundy);
+  color: var(--color-gold-light);
+}
+
+.dual-portal-links {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.dual-portal-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-maroon);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.dual-portal-links a:hover {
+  color: #a27a3e;
+}
+
+/* ==============================
+   STEPS SECTION
+============================== */
+.register-steps-section {
+  padding: 90px 24px;
+  background: var(--color-cream);
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.step-card {
+  padding: 30px 24px;
+  background: #ffffff;
+  border: 1px solid rgba(84, 27, 43, 0.14);
+  transition: var(--transition);
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-gold);
+  box-shadow: var(--shadow-soft);
+}
+
+.step-number {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  line-height: 1;
+  color: var(--color-gold);
+}
+
+.step-card h3 {
+  margin-top: 14px;
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 600;
+  color: var(--color-burgundy);
+}
+
+.step-card p {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--color-muted);
+}
+
+/* ==============================
+   REMINDERS SECTION
+============================== */
+.register-reminders-section {
+  padding: 0 24px 100px;
+  background: var(--color-cream);
+}
+
+.reminders-box {
+  padding: 40px 38px;
+  background: linear-gradient(
+    135deg,
+    var(--color-maroon) 0%,
+    var(--color-burgundy) 100%
+  );
+  border: 1px solid var(--color-gold);
+  color: var(--color-cream);
+}
+
+.reminders-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.reminders-header svg {
+  color: var(--color-gold);
+  flex-shrink: 0;
+}
+
+.reminders-header span {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: var(--color-gold-light);
+}
+
+.reminders-header h3 {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--color-ivory);
+}
+
+.reminders-list {
+  padding-left: 20px;
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reminders-list li {
+  font-size: 14px;
+  line-height: 1.75;
+  color: rgba(246, 240, 228, 0.88);
+}
+
+.reminders-footer {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(196, 154, 82, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.reminders-footer p {
+  font-size: 14px;
+  color: rgba(246, 240, 228, 0.82);
+}
+
+.reminders-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold-light);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  transition: var(--transition);
+}
+
+.reminders-link:hover {
+  background: var(--color-gold);
+  color: var(--color-burgundy);
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media (max-width: 980px) {
+  .dual-portal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .register-hero {
+    padding: 65px 20px 75px;
+  }
+
+  .register-main-section,
+  .register-steps-section {
+    padding: 60px 18px;
+  }
+
+  .register-reminders-section {
+    padding: 0 18px 75px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reminders-box {
+    padding: 28px 22px;
+  }
+
+  .day-portal-header,
+  .day-portal-list,
+  .day-portal-footer {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+}

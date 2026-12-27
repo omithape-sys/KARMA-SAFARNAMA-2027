@@ -14,6 +14,8 @@ import {
 import { festivalEvents } from '../data/events'
 import './Contingent.css'
 
+const CL_REGISTRATION_URL = 'https://forms.gle/cZfRXcSXbNSct98b8'
+
 const contingentLeaders = [
   {
     name: 'Mr. Om Bhanushali',
@@ -280,15 +282,20 @@ function Contingent() {
               <span className="cta-tag">
                 <Sparkles size={14} /> READY TO COMPETE?
               </span>
-              <h3>Register Your College Contingent</h3>
+              <h3>Register Your College Contingent (CL)</h3>
               <p>
-                Submit your college details and competition-wise participant
-                names for SAFARNAMA 2027.
+                Submit your college details and register as an official
+                Contingent Leader for SAFARNAMA 2027.
               </p>
             </div>
-            <Link to="/register" className="contingent-cta-btn">
-              PROCEED TO REGISTER <ArrowRight size={16} />
-            </Link>
+            <a
+              href={CL_REGISTRATION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="contingent-cta-btn"
+            >
+              CL REGISTRATION <ArrowRight size={16} />
+            </a>
           </div>
         </div>
       </section>

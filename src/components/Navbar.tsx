@@ -12,7 +12,7 @@ export default function Navbar() {
       <div className="navbar-container">
         <Link to="/" className="navbar-brand" onClick={closeMenu}>
           <img
-            src="/safarnama-logo.webp"
+            src="/logo.png"
             alt="SAFARNAMA 2027 Logo"
             className="navbar-logo-img"
           />

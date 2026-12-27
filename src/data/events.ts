@@ -184,13 +184,12 @@ export const festivalEvents: FestivalEvent[] = [
       'Capture moments and turn them into stories worth remembering.',
     icon: Clapperboard,
     rules: [
-      'Reel-making competition will be conducted on both Day 1 and Day 2.',
+      'Reel-making competition will be conducted on Day 1 only.',
       'Reel duration: 30 seconds to 1 minute.',
       'The reel must showcase the given theme.',
       'Ready-made templates are prohibited.',
       'Original editing is required.',
-      'Offensive content is not allowed.',
-      'Day 2 reel submissions must be submitted before 12:00 PM (noon).'
+      'Offensive content is not allowed.'
     ],
     points: standardPoints
   },
@@ -257,30 +256,6 @@ export const festivalEvents: FestivalEvent[] = [
       'Maximum four participants from each college.',
       'Talent-round music track must be submitted in advance.',
       'Vulgar songs and inappropriate outfits are prohibited.'
-    ],
-    points: standardPoints
-  },
-  {
-    id: 'day2-reel-making',
-    day: 2,
-    dayLabel: 'DAY 2',
-    date: '13 JANUARY 2027',
-    number: '04',
-    name: 'YAADON KA SAFAR',
-    category: 'REEL MAKING',
-    time: 'Submit before 12:00 PM',
-    venue: 'Campus Wide',
-    description:
-      'Capture moments and turn them into stories worth remembering.',
-    icon: Clapperboard,
-    rules: [
-      'Reel-making competition will be conducted on both Day 1 and Day 2.',
-      'Reel duration: 30 seconds to 1 minute.',
-      'The reel must showcase the given theme.',
-      'Ready-made templates are prohibited.',
-      'Original editing is required.',
-      'Offensive content is not allowed.',
-      'Day 2 reel submissions must be submitted before 12:00 PM (noon).'
     ],
     points: standardPoints
   }

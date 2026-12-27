@@ -1,87 +1,49 @@
-import { useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
-import { ArrowRight, Menu, X } from 'lucide-react'
-import './Navbar.css'
+import { useState } from 'react';
+import { Link, NavLink } from 'react-router-dom';
+import './Navbar.css';
 
-function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false)
+export default function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
 
-  const closeMenu = () => setMenuOpen(false)
+  const closeMenu = () => setMenuOpen(false);
 
   return (
-    <nav className="navbar">
-      <div className="nav-inner">
-        <Link to="/" className="brand" onClick={closeMenu}>
-          <span className="brand-symbol">K</span>
-          <span className="brand-name">
-            KARMA <span>×</span> AARAMBH
-            <small>SAFARNAMA 2027</small>
-          </span>
+    <header className="navbar">
+      <div className="navbar-container">
+        <Link to="/" className="navbar-brand" onClick={closeMenu}>
+          <img
+            src="/safarnama-logo.webp"
+            alt="SAFARNAMA 2027 Logo"
+            className="navbar-logo-img"
+          />
+          <div className="navbar-brand-text">
+            <span className="brand-main">KARMA × AARAMBH</span>
+            <span className="brand-sub">SAFARNAMA 2027</span>
+          </div>
         </Link>
 
-        <div className={`nav-links ${menuOpen ? 'nav-active' : ''}`}>
-          <NavLink
-            to="/"
-            end
-            className={({ isActive }) => (isActive ? 'nav-current' : '')}
-            onClick={closeMenu}
-          >
-            Home
-          </NavLink>
-          <NavLink
-            to="/about"
-            className={({ isActive }) => (isActive ? 'nav-current' : '')}
-            onClick={closeMenu}
-          >
-            About
-          </NavLink>
-          <NavLink
-            to="/events"
-            className={({ isActive }) => (isActive ? 'nav-current' : '')}
-            onClick={closeMenu}
-          >
-            Events
-          </NavLink>
-          <NavLink
-            to="/rules"
-            className={({ isActive }) => (isActive ? 'nav-current' : '')}
-            onClick={closeMenu}
-          >
-            Rules
-          </NavLink>
-          <NavLink
-            to="/contingent"
-            className={({ isActive }) => (isActive ? 'nav-current' : '')}
-            onClick={closeMenu}
-          >
-            Contingent
-          </NavLink>
-          <NavLink
-            to="/contact"
-            className={({ isActive }) => (isActive ? 'nav-current' : '')}
-            onClick={closeMenu}
-          >
-            Contact
-          </NavLink>
-          <NavLink
-            to="/register"
-            className="nav-register"
-            onClick={closeMenu}
-          >
-            Register <ArrowRight size={15} />
-          </NavLink>
-        </div>
-
         <button
-          className="menu-toggle"
+          className={`navbar-toggle ${menuOpen ? 'open' : ''}`}
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle navigation"
         >
-          {menuOpen ? <X /> : <Menu />}
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
-      </div>
-    </nav>
-  )
-}
 
-export default Navbar
+        <nav className={`navbar-links ${menuOpen ? 'active' : ''}`}>
+          <NavLink to="/" end onClick={closeMenu}>Home</NavLink>
+          <NavLink to="/about" onClick={closeMenu}>About</NavLink>
+          <NavLink to="/events" onClick={closeMenu}>Events</NavLink>
+          <NavLink to="/rules" onClick={closeMenu}>Rules</NavLink>
+          <NavLink to="/contingent" onClick={closeMenu}>Contingent</NavLink>
+          <NavLink to="/contact" onClick={closeMenu}>Contact</NavLink>
+          <Link to="/register" className="navbar-register-btn" onClick={closeMenu}>
+            Register →
+          </Link>
+        </nav>
+      </div>
+    </header>
+  );
+}

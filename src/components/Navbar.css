@@ -1,0 +1,159 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #2b0910;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+  width: 100%;
+}
+
+.navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.navbar-logo-img {
+  height: 44px;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+  background-color: #fff8ee;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #d4af37;
+  display: block;
+}
+
+.navbar-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.brand-main {
+  color: #fff8ee;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.brand-sub {
+  color: #d4af37;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-links a {
+  color: #f3e5d8;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #e0b963;
+}
+
+.navbar-register-btn {
+  background-color: #d4af5f;
+  color: #2b0910 !important;
+  font-weight: 600;
+  padding: 0.55rem 1.15rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-register-btn:hover {
+  background-color: #e5c478;
+}
+
+.navbar-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 19px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.navbar-toggle span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: #d4af5f;
+  border-radius: 2px;
+  transition: all 0.25s ease;
+}
+
+@media (max-width: 900px) {
+  .navbar-container {
+    padding: 0.65rem 1rem;
+  }
+
+  .navbar-logo-img {
+    height: 36px;
+    max-width: 110px;
+    padding: 3px 6px;
+  }
+
+  .brand-main {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+  }
+
+  .brand-sub {
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+  }
+
+  .navbar-toggle {
+    display: flex;
+  }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #2b0910;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+    flex-direction: column;
+    align-items: center;
+    padding: 1.25rem 1rem;
+    gap: 1.1rem;
+  }
+
+  .navbar-links.active {
+    display: flex;
+  }
+
+  .navbar-register-btn {
+    width: 100%;
+    max-width: 220px;
+    text-align: center;
+  }
+}

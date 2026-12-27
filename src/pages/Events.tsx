@@ -67,7 +67,7 @@ function Events() {
             </div>
 
             <h1>
-              Two Days. <span>Eleven Stages.</span>
+              Two Days. <span>Ten Stages.</span>
             </h1>
 
             <p className="events-page-subtitle">

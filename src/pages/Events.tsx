@@ -87,7 +87,7 @@ function Events() {
               className={`filter-tab ${dayFilter === 'all' ? 'active' : ''}`}
               onClick={() => setDayFilter('all')}
             >
-              ALL EVENTS (11)
+              ALL EVENTS (10)
             </button>
             <button
               className={`filter-tab ${dayFilter === 1 ? 'active' : ''}`}
@@ -99,7 +99,7 @@ function Events() {
               className={`filter-tab ${dayFilter === 2 ? 'active' : ''}`}
               onClick={() => setDayFilter(2)}
             >
-              DAY 2 • 13 JAN (04)
+              DAY 2 • 13 JAN (03)
             </button>
           </div>
 

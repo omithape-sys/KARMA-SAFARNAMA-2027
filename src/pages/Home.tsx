@@ -90,13 +90,7 @@ const dayTwoEvents = [
     icon: Crown,
     number: '03'
   },
-  {
-    name: 'YAADON KA SAFAR',
-    category: 'REEL MAKING',
-    description: 'Capture moments and turn them into stories worth remembering.',
-    icon: Clapperboard,
-    number: '04'
-  }
+  
 ]
 
 function Home() {
